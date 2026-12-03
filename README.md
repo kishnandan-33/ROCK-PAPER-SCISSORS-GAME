@@ -6,7 +6,7 @@
 
 A feature-rich Rock Paper Scissors game with both single-player (vs AI) and multiplayer (LAN) modes, built with JavaFX and MySQL.
 
-## Features
+## Features.
 
 🎮 **Game Modes**:
 - Rock, Paper, Scissors game with score tracking
