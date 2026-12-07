@@ -46,7 +46,6 @@ A feature-rich Rock Paper Scissors game with both single-player (vs AI) and mult
 - Maven 3.6+
 
 ### Setup Instructions
-
 1. **Clone the repository**:
    ```bash
    git clone https://github.com/kishnandan-33/ROCK-PAPER-SCISSORS-GAME.git
