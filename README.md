@@ -5,7 +5,6 @@
 ![MySQL](https://img.shields.io/badge/MySQL-8.0-lightblue)
 
 A feature-rich Rock Paper Scissors game with both single-player (vs AI) and multiplayer (LAN) modes, built with JavaFX and MySQL.
-
 ## Features.
 
 🎮 **Game Modes**:
